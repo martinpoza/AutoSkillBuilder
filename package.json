@@ -1,12 +1,13 @@
 {
   "name": "autoskillbuilder",
   "version": "1.0.0",
-  "description": "",
+  "description": "Turns my corrections to Claude into a skill file, with a free local AI",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "chats": "node chats.js"
+    "chats": "node chats.js",
+    "start": "node index.js",
+    "again": "node index.js again"
   },
   "keywords": [],
   "author": "",
